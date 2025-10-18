@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi you found me! I am Otis 👋
 
-<!--
-**Snaggyy12/Snaggyy12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trying to be like Elliot Alderson
 
-Here are some ideas to get you started:
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th scope="col">🔬Currently Working On</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Creating a Python key logger</td>
+    </tr>
+  </tbody>
+</table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently jumping over the firewall 🤓
