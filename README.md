@@ -10,7 +10,7 @@ Trying to be like Elliot Alderson
   </thead>
   <tbody>
     <tr>
-      <td>Creating a Python key logger</td>
+      <td>Creating a SIEM Lab Environment</td>
     </tr>
   </tbody>
 </table>
